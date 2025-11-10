@@ -1,0 +1,41 @@
+.form {
+  width: 320px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #7f7fff;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #f8f9ff;
+}
+
+.inputBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.inputBlock input {
+  padding: 8px 10px;
+  border: 1px solid #777;
+  border-radius: 6px;
+}
+
+.button {
+  padding: 10px;
+  border: none;
+  background: #7f7fff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #5959ff;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+}
